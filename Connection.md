@@ -1,6 +1,6 @@
 # How to connect cli wallet with remote daemon
 
-* Go to https://github.com/evolution-project/evolution/releases download the version
+* Go to https://github.com/evolution-project/evolution1.0-depreciate/releases/ download the version
   for windows or linux and extract it
 
 * Inside the extracted folder copy your 2 wallet files: walletName , walletName.keys
